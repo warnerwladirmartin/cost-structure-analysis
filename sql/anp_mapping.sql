@@ -6,7 +6,7 @@
 -- OLUC regulatory surcharge (12% on applicable lubricant products).
 --
 -- The result of this query is imported into the Google Sheets OLUC tab
--- (Custos_Estrutura_Panther_v2). The OLUC tab is then referenced by the
+-- (CostStructure_v2). The OLUC tab is then referenced by the
 -- RESULTADO tab via XLOOKUP to apply the surcharge to each PA cost.
 --
 -- Source table (DAGDA ERP / PostgreSQL):

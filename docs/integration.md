@@ -2,10 +2,10 @@
 
 ## Overview
 
-The cost workbook (Custos_Estrutura_Panther_v2) is the upstream data source for the pricing engine (EP_MOTOR_PRECIFICACAO v3.0). Costs flow one-way: cost workbook calculates → pricing engine reads.
+The cost workbook (CostStructure_v2) is the upstream data source for the pricing engine (EP_MOTOR_PRECIFICACAO v3.0). Costs flow one-way: cost workbook calculates → pricing engine reads.
 
 ```
-Custos_Estrutura_Panther_v2
+CostStructure_v2
   RESULTADO tab, column H (custo_c_oluc)
        │
        │  Apps Script lerCustos_() function
@@ -36,7 +36,7 @@ The Apps Script function reads from the cost workbook by Sheet ID. The ID is con
 
 ```javascript
 // Conceptual flow of lerCustos_() in EP_MOTOR v3.0:
-// 1. Opens Custos_Estrutura_Panther_v2 by Sheet ID (CONFIG!B5)
+// 1. Opens CostStructure_v2 by Sheet ID (CONFIG!B5)
 // 2. Reads RESULTADO tab columns A (cod_item) and H (custo_c_oluc)
 // 3. Builds a lookup map: cod_item → custo_c_oluc
 // 4. For each row in TABELA_NOVA, writes matched cost into column F (CUSTO_PROD)
@@ -92,5 +92,5 @@ No manual data transfer between spreadsheets is needed. The Apps Script reads th
 ## Notes
 
 - Both workbooks live in Google Drive; no file download/upload step is required
-- If Custos_Estrutura_Panther_v2 is renamed or its ID changes, CONFIG!B5 in EP_MOTOR must be updated
+- If CostStructure_v2 is renamed or its ID changes, CONFIG!B5 in EP_MOTOR must be updated
 - The HISTORICO tab (currently empty) is planned to store timestamped snapshots of RESULTADO — once implemented via Apps Script, it will provide audit trails for each pricing cycle

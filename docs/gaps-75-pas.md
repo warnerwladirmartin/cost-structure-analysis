@@ -23,9 +23,9 @@ These products have a `custo_anterior` value from a previous pricing cycle but n
 
 ---
 
-## Group 2 — 17 PAs: Base oils / bulk Energy Petro products
+## Group 2 — 17 PAs: Base oils / bulk the company products
 
-These are base oils or bulk lubricants sold under the Energy Petro brand, typically in large containers (IBC, 1000L, drums).
+These are base oils or bulk lubricants sold under the the company brand, typically in large containers (IBC, 1000L, drums).
 
 **Open question**: Is the cost a direct purchase price (MP-style), or does the product have its own multi-component structure?
 
@@ -33,7 +33,7 @@ These are base oils or bulk lubricants sold under the Energy Petro brand, typica
 - If cost is direct (purchased as-is or repackaged without formulation): add the product to CUSTOS_MP with cost entered manually, and create a single-line ESTRUTURA_PAs entry with `tipo = MP` and `quantidade = 1`
 - If cost requires a formulation: extract the structure from DAGDA and add to ESTRUTURA_PEs / PE_RESUMO, then link from ESTRUTURA_PAs
 
-**Contact**: Procurement team or the responsible product manager for Energy Petro private-label items.
+**Contact**: Procurement team or the responsible product manager for the company private-label items.
 
 ---
 

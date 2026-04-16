@@ -1,4 +1,4 @@
-# Workbook Structure — Custos_Estrutura_Panther_v2
+# Workbook Structure — CostStructure_v2
 
 8-tab Google Sheets workbook. Data flows left to right: CONFIG → CUSTOS_MP → ESTRUTURA_PEs → PE_RESUMO → ESTRUTURA_PAs → OLUC → RESULTADO → HISTORICO.
 
